@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:57:05.958372+00:00",
+  "updated_at": "2026-12-08T03:04:06.930443+00:00",
   "events": [
     {
       "title": "2025 Spring Clinical Meeting",
@@ -20,6 +20,26 @@
       "source_url": "https://www.aapm.org/meetings/",
       "verified_at": "2026-12-01T03:56:53.725656+00:00",
       "id": "aapm|spring clinical meeting|2025"
+    },
+    {
+      "title": "2025 National Proton Conference",
+      "series": "National Proton Conference",
+      "start_date": "2025-05-02",
+      "end_date": "2025-05-02",
+      "location": "Philadelphia, Pennsylvania",
+      "description": "The 2025 National Proton Conference highlighting major advances in research, patient access, and clinical innovation.",
+      "abstract_deadline": null,
+      "registration_deadline": null,
+      "evidence": "Philadelphia, PA — Against a backdrop of growing clinical evidence and a sharpened focus on advancing patient access, leaders in radiation oncology gathered at the 2025 National Proton Conference (NPC)… May 2, 2025",
+      "date_evidence": "May 2, 2025",
+      "location_evidence": "Philadelphia, PA",
+      "organizer_evidence": "leaders in radiation oncology gathered at the 2025 National Proton Conference (NPC)",
+      "organization": "NAPT",
+      "category": "Proton Therapy",
+      "url": "https://proton-therapy.org/events/",
+      "source_url": "https://proton-therapy.org/events/",
+      "verified_at": "2026-12-08T03:04:04.451746+00:00",
+      "id": "napt|national proton conference|2025"
     },
     {
       "title": "2025 Annual Meeting & Exhibition",
