@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:04:06.930443+00:00",
+  "updated_at": "2026-12-15T10:52:53.862142+00:00",
   "events": [
     {
       "title": "2025 Spring Clinical Meeting",
@@ -122,6 +122,26 @@
       "id": "aapm|annual meeting and exhibition|2026"
     },
     {
+      "title": "The Dana-Farber Proton Therapy Symposium: Advancing the Conversation on the Future of Proton Therapy",
+      "series": "The Dana-Farber Proton Therapy Symposium",
+      "start_date": "2026-09-26",
+      "end_date": "2026-09-26",
+      "location": "Boston, Massachusetts",
+      "description": "A focused symposium bringing together proton therapy experts to discuss the future of the field.",
+      "abstract_deadline": null,
+      "registration_deadline": null,
+      "evidence": "September 26, 2026 | Dana-Farber Cancer Institute | Boston, Massachusetts",
+      "date_evidence": "September 26, 2026",
+      "location_evidence": "Dana-Farber Cancer Institute | Boston, Massachusetts",
+      "organizer_evidence": "NAPT Member Center Dana-Farber Cancer Institute will bring together proton therapy experts",
+      "organization": "NAPT",
+      "category": "Proton Therapy",
+      "url": "https://proton-therapy.org/the-dana-farber-proton-therapy-symposium-advancing-the-conversation-on-the-future-of-proton-therapy/",
+      "source_url": "https://proton-therapy.org/events/",
+      "verified_at": "2026-12-15T10:52:52.321745+00:00",
+      "id": "napt|the dana farber proton therapy symposium|2026"
+    },
+    {
       "title": "2026 Annual Meeting",
       "series": "Annual Meeting",
       "start_date": "2026-10-09",
@@ -222,18 +242,18 @@
       "start_date": "2027-06-07",
       "end_date": "2027-06-12",
       "location": "Bangkok, Thailand",
-      "description": "The 65th Annual Conference of the Particle Therapy Co-Operative Group.",
+      "description": "Annual conference organized by PTCOG featuring scientific meetings and educational sessions.",
       "abstract_deadline": null,
       "registration_deadline": null,
       "evidence": "PTCOG 65 Queen Sirikit National Convention Center (QSNCC) June 7-12, 2027",
       "date_evidence": "June 7-12, 2027",
       "location_evidence": "Queen Sirikit National Convention Center (QSNCC)",
-      "organizer_evidence": "PTCOG Organizes Annual Conferences",
+      "organizer_evidence": "PTCOG Organizes Annual Conferences with Scientific Meetings and Educational Sessions",
       "organization": "PTCOG",
       "category": "Proton Therapy",
       "url": "https://ptcog.online/future-ptcog-conferences/?print=print",
       "source_url": "https://ptcog.online/future-ptcog-conferences/?print=print",
-      "verified_at": "2026-12-01T03:57:01.344168+00:00",
+      "verified_at": "2026-12-15T10:52:47.657919+00:00",
       "id": "ptcog|annual ptcog conference|2027"
     },
     {
